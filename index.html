@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Assessment Report</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <h1 class="page-title">Speaking Assessment Report</h1>
+
+    <div class="report-container">
+      <div class="report-grid">
+        
+        <div class="left-panel">
+          <section>
+            <h2 id="sname"></h2>
+            <p class="overall-score">
+              Overall Score: <span id="overall-score"></span> / 9
+            </p>
+          </section>
+
+          <section>
+            <h3>Skill-wise Scores</h3>
+            <div id="skills-container"></div>
+          </section>
+        </div>
+
+        
+        <div class="right-panel">
+          <section>
+            <h3>Score Overview</h3>
+            <canvas id="scoreChart"></canvas>
+          </section>
+        </div>
+      </div>
+
+      
+      <section class="feedback-section">
+        <h3>Descriptive Feedback</h3>
+        <p id="feedback-text"></p>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
